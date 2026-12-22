@@ -33,7 +33,7 @@ Explore the [`examples/`](examples/) directory for the source and generated diag
 - Optional device catalogue enrichment; unknown hardware can still be documented.
 - Diagnostics and recovery for malformed or ambiguous input.
 - Deterministic SVG rendering, external references and cable schedules.
-- Integrations for the CLI, browser playground and Obsidian, plus a Hugo proof.
+- A CLI, browser playground, standalone [Obsidian plugin](https://github.com/mediocreatmybest/obsidian-rackdown) and Hugo proof.
 
 RackDown records what you document. It does not validate whether an installation is electrically, mechanically or topologically safe.
 
@@ -70,7 +70,6 @@ The CLI uses the pinned offline device catalogue; it does not require network ac
 | `packages/rackdown-core` | Parser, resolver, diagnostics, layout and SVG renderer |
 | `packages/rackdown-devices` | Curated and full device catalogues |
 | `packages/rackdown-cli` | Render, check and cable-schedule commands |
-| `packages/obsidian-rackdown` | Obsidian integration |
 | `apps/playground` | Browser playground |
 | `apps/hugo-rackdown` | Static-site rendering proof |
 | `docs/` | Language, authoring and architecture documentation |
@@ -91,6 +90,6 @@ Start with the [authoring cheat sheet](docs/authoring-cheat-sheet.md), then cons
 
 ## Project status and licence
 
-RackDown is experimental; workspace packages are not currently presented as published releases. The Obsidian adapter has been tested on desktop; mobile validation remains outstanding.
+RackDown is experimental; workspace packages are not currently presented as published releases.
 
 The project is licensed under **AGPL-3.0-only**. Pinned upstream device data has its own CC0 provenance; see the [catalogue documentation](docs/upstream-catalogue.md).

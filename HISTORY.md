@@ -20,7 +20,6 @@ The [NetBox Community Device Type Library](https://github.com/netbox-community/d
 
 The same preference for low overhead is why core currently stays independent of any one host. Obsidian is super useful because it can turn RackDown blocks into rack diagrams inside notes quickly, and the browser playground is useful for, well... being a playgound, but neither one defines RackDown. SVG, similarly is just one way of drawing the resolved rack rather than becoming the rack itself.
 
-RackDown is an experiment that started in a scratchpad before I thought I'd move it into its own repository, so friends can also ignore it.
-The public repository is starting from a cleaner baseline rather than carrying over thousands of commits and every broken experiment, abandoned idea and note. Does this history matter? Probably not, and I don't think anything would really read this anyway.
+RackDown started as an experiment. I gave it its own repository so friends can also ignore it.
 
 Do I think this will ever be used in my environment? Doubtful, but at least I can use it for home and if other people find it useful, that's a bonus.
