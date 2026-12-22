@@ -30,8 +30,7 @@ export interface CableScheduleExternalEndpoint {
 }
 
 export type CableScheduleEndpoint =
-  | CableScheduleDeviceEndpoint
-  | CableScheduleExternalEndpoint;
+  CableScheduleDeviceEndpoint | CableScheduleExternalEndpoint;
 
 export interface CableScheduleRow {
   connectionId: string;

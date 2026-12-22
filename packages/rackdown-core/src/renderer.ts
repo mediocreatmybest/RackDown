@@ -134,8 +134,7 @@ interface ProjectedExternal extends LayoutExternal, RectMm {
 }
 
 type ProjectedConnectionEndpoint =
-  | LayoutDeviceEndpoint
-  | (LayoutExternalEndpoint & { anchor: PointMm });
+  LayoutDeviceEndpoint | (LayoutExternalEndpoint & { anchor: PointMm });
 
 interface ProjectedConnection extends Omit<LayoutConnection, 'from' | 'to'> {
   from: ProjectedConnectionEndpoint;

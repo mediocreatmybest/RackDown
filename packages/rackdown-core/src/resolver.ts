@@ -72,8 +72,7 @@ interface ResolvedExternalReference {
 }
 
 type ResolvedEndpointReference =
-  | ResolvedDeviceReference
-  | ResolvedExternalReference;
+  ResolvedDeviceReference | ResolvedExternalReference;
 
 // Placement coexistence policy:
 // - blanks never coexist with other placements;
