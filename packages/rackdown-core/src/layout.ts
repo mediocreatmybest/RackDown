@@ -82,8 +82,7 @@ export interface LayoutExternalEndpoint {
 }
 
 export type LayoutConnectionEndpoint =
-  | LayoutDeviceEndpoint
-  | LayoutExternalEndpoint;
+  LayoutDeviceEndpoint | LayoutExternalEndpoint;
 
 export interface LayoutConnection {
   id: string;

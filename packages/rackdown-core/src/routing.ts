@@ -59,10 +59,7 @@ export const NORMAL_ROUTING_ENVELOPE_MM: {
 })();
 
 export type SvgConnectionRouting =
-  | 'direct'
-  | 'orthogonal'
-  | 'lanes'
-  | 'perimeter';
+  'direct' | 'orthogonal' | 'lanes' | 'perimeter';
 
 export interface SlotBounds {
   topY: number;

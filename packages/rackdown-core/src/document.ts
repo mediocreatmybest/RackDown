@@ -56,8 +56,7 @@ export interface ExternalEndpointReference {
 }
 
 export type ConnectionEndpointReference =
-  | DeviceEndpointReference
-  | ExternalEndpointReference;
+  DeviceEndpointReference | ExternalEndpointReference;
 
 export interface ConnectionStatement {
   kind: 'connection';

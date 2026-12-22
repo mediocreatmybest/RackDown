@@ -2,10 +2,7 @@ import type { ConnectionStatement } from './document.js';
 import type { LayoutConnectionEndpoint, LayoutDevice } from './layout.js';
 
 export type ConnectionCategory =
-  | 'power'
-  | 'network'
-  | 'console'
-  | 'unclassified';
+  'power' | 'network' | 'console' | 'unclassified';
 export function isConnectionCategory(
   value: unknown,
 ): value is ConnectionCategory {
