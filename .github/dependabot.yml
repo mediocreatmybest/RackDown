@@ -9,3 +9,13 @@ updates:
     directory: "/" # Location of package manifests
     schedule:
       interval: "weekly"
+
+    groups:
+      tooling-patches:
+        dependency-type: "development"
+        patterns:
+          - "@biomejs/biome"
+          - "@types/node"
+          - "vitest"
+        update-types:
+          - "patch"
